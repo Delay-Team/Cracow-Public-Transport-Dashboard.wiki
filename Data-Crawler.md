@@ -10,6 +10,7 @@ TTSS doesn't return actual and planned time when you call tripInfo endpoint
 Referring to: [TTSS documentation](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation)
 
 1. Call all stop data: [all stops data](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation#call-for-all-stops-data).
+
 Stop object should look like:
 ```json
 {
@@ -23,6 +24,7 @@ Stop object should look like:
 ```
 2. Get save 'shorName', we will call another endpoint
 3. Call stop data: [Stop Data](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation#get-stop-data)
+
 Trip object should look like:
 ```json
 {
