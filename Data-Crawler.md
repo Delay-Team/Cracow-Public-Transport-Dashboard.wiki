@@ -8,3 +8,39 @@ TTSS doesn't return actual and planned time when you call tripInfo endpoint
 
 ### Getting delay data 
 Referring to: [TTSS documentation](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation)
+
+1. Call all stop data: [all stops data](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation#call-for-all-stops-data).
+Stop object should look like:
+```json
+{
+      "category": "tram",
+      "id": "8059230041856278766",
+      "latitude": 180367133,
+      "longitude": 72043450,
+      "name": "Os.Piastów",
+      "shortName": "378"
+    }
+```
+2. Get save 'shorName', we will call another endpoint
+3. Call stop data: [Stop Data](https://github.com/Delay-Team/Cracow-Public-Transport-Dashboard/wiki/TTSS-documentation#get-stop-data)
+Trip object should look like:
+```json
+{
+      "actualRelativeTime": 904,
+      "actualTime": "17:50",
+      "direction": "Mistrzejowice",
+      "mixedTime": "15 %UNIT_MIN%",
+      "passageid": "-1188950301164158454",
+      "patternText": "14",
+      "plannedTime": "17:53",
+      "routeId": "8059228650286874662",
+      "status": "PREDICTED",
+      "tripId": "8059232507167563532",
+      "vehicleId": "-1188950296858997981"
+    }
+
+```
+4. Get actual and planned time. You can calculate that the delay is 3 minutes.
+5. Save data to db.
+
+
