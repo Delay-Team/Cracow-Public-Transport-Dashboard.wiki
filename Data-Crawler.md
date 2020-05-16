@@ -43,6 +43,16 @@ Trip object should look like:
 
 ```
 4. Get actual and planned time. You can calculate that the delay is 3 minutes.
-5. Save data to db.
+5. Save data to DB.
 
+### Saving object to Database
+We should save the following information:
+* Trip Id (if it is possible you this as _id) 
+* actual time
+* planned time
+* type of transport (tram/bus)
+* line number
+* stop name 
+* stop short name
+* time saved in Db (if DB engine doesn't support it automatically) 
 
